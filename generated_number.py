@@ -1,3 +1,4 @@
+
 import random
 
 low = int(input("Lowest number: "))
